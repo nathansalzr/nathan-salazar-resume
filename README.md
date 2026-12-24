@@ -7,7 +7,7 @@
 </picture>
 </h1>
 
-<p align="center">Downey, CA | <a href="mailto:nathansalazar.work@proton.me">nathansalazar.work@proton.me</a> | <a href="https://github.com/nathansalzr">GitHub</a> | U.S. Citizen, eligible for security clearance</p>
+<p align="center">Downey, CA | <a href="mailto:nathansalazar.work@proton.me">nathansalazar.work@proton.me</a> | <a href="https://github.com/nathansalzr">GitHub</a> | <a href="https://www.linkedin.com/in/nathandsalazar">LinkedIn</a> | U.S. Citizen, eligible for security clearance</p>
 
 <h2>PROFESSIONAL SUMMARY</h2>
 
@@ -25,18 +25,18 @@
 
 | Project | What it shows | See it |
 |---|---|---|
-| **E2EE Chat** | Encryption, and a real attack it defeats | [Code](https://github.com/nathansalzr/E2EE-Chat) |
+| **CipherWire** | Encryption, and a real attack it defeats | [Code](https://github.com/nathansalzr/CipherWire) |
 | **Dime Detective** | Full-stack web app with account security | [Code](https://github.com/nathansalzr/Dime-Detective) |
 | **Canvas+** | Integration lead on a larger team | [Code](https://github.com/H1bi-562/Canvas-plus) |
 | **Detour LA** | Network analysis on real transit data | [Code](https://github.com/nathansalzr/metro-breakdown) |
 
 <table><tr><td>
-<img align="right" src="images/e2ee-chat.png" alt="A sealed envelope" width="150">
-<h3>E2EE Chat: End-to-End Encrypted Terminal Chat</h3>
+<img align="right" src="images/cipherwire.png" alt="A sealed envelope" width="150">
+<h3>CipherWire: End-to-End Encrypted Terminal Chat</h3>
 <em>Nov 2026</em><br>
 CECS 378 Computer Security, CSULB | Lead developer, team of 4 (35 of 36 commits on the main branch)<br>
 <code>Python 3.12</code> <code>cryptography</code> <code>Wireshark</code> <code>pytest</code> <code>ruff</code> <code>GitHub Actions</code><br>
-<a href="https://github.com/nathansalzr/E2EE-Chat">Code</a> · <a href="https://github.com/nathansalzr/E2EE-Chat/blob/main/docs/security-story.md">Security story</a> · <a href="https://github.com/nathansalzr/E2EE-Chat/blob/main/docs/protocol.md">Protocol</a> · <a href="https://github.com/nathansalzr/E2EE-Chat/blob/main/docs/development-log.md">Development log</a> · <a href="https://github.com/nathansalzr/E2EE-Chat/blob/main/docs/ROADMAP.md">Roadmap</a>
+<a href="https://github.com/nathansalzr/CipherWire">Code</a> · <a href="https://github.com/nathansalzr/CipherWire/blob/main/docs/security-story.md">Security story</a> · <a href="https://github.com/nathansalzr/CipherWire/blob/main/docs/protocol.md">Protocol</a> · <a href="https://github.com/nathansalzr/CipherWire/blob/main/docs/development-log.md">Development log</a> · <a href="https://github.com/nathansalzr/CipherWire/blob/main/docs/ROADMAP.md">Roadmap</a>
 <ul>
 <li>Designed a length-prefixed TCP message protocol (4-byte length prefix, UTF-8 JSON, 64 KiB cap), wrote the team's protocol specification, and built the relay server and client with tests</li>
 <li>Hardened a teammate's man-in-the-middle (MITM) proxy, adding clean disconnects, error handling, tests and a tamper mode that modifies messages in transit; captured plaintext traffic in Wireshark as evidence of the vulnerability</li>
@@ -103,8 +103,8 @@ CECS 427 Dynamic Networks, CSULB | Project manager, team of 6; wrote most of the
 
 <ul>
 <li>Held team roles from lead developer (team of 4) and integration lead (team of 5+) to project manager (team of 6) and director (team of 10)</li>
-<li>E2EE Chat: wrote a roadmap of six use cases with "done when" criteria and a Definition of Done, and traced each acceptance criterion to named tests</li>
-<li>E2EE Chat: built the Agile backlog workbook (53 tasks, 89 hours) and use case documentation with acceptance criteria and task breakdowns, and cut scope from four sprints to one, recorded in a scope-change log</li>
+<li>CipherWire: wrote a roadmap of six use cases with "done when" criteria and a Definition of Done, and traced each acceptance criterion to named tests</li>
+<li>CipherWire: built the Agile backlog workbook (53 tasks, 89 hours) and use case documentation with acceptance criteria and task breakdowns, and cut scope from four sprints to one, recorded in a scope-change log</li>
 <li>Dime Detective: verified every Sprint 1 acceptance criterion manually in the browser against the real database, alongside automated tests</li>
 </ul>
 
